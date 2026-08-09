@@ -1,0 +1,16 @@
+Package: p2oncology
+Title: Single Arm Phase 2 Oncology Trial R Code Library
+Version: 0.1
+Authors@R: 
+    person("Ping", "Gao", , "ping.gao@innovatiostat.com", role = c("aut", "cre"))
+Description: Single arm phase 2 oncology trial.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Imports: foreach, dplyr, jsonlite
+Depends: clinfun, mvtnorm, doParallel
+NeedsCompilation: no
+Packaged: 2026-07-31 01:09:29 UTC; chengboqin
+Author: Ping Gao [aut, cre]
+Maintainer: Ping Gao <ping.gao@innovatiostat.com>
